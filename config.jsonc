@@ -42,7 +42,7 @@
   // backupUrl — резервная ссылка этой подписки (пока только хранится в конфиге),
   // updatedAt — своё время обновления, например "2026-11-07T17:00:00Z" (пусто — общее из «Основное»)
   "list": [
-    { "id": "main", "name": { "ru": "Основная", "en": "Main" }, "allUrl": "https://example.com/sub/all", "backupUrl": "", "updatedAt": "" },
+    { "id": "main", "name": { "ru": "Основная", "en": "Main" }, "allUrl": "https://raw.githubusercontent.com/nikkraft/Nikkraft-VPN/refs/heads/main/MyConfigMain", "backupUrl": "", "updatedAt": "" },
     { "id": "reserve", "name": { "ru": "Резерв", "en": "Backup" }, "allUrl": "https://example.com/sub/reserve", "backupUrl": "", "updatedAt": "" },
   ],
 },
